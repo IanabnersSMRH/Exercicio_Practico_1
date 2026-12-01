@@ -88,3 +88,4 @@ Serializar `modelo_fraude_opt.pkl` y `scaler_fraude.pkl` con `joblib` es fundame
    ```bash
    python3 practica_fraude_ec2.py
    ```
+   

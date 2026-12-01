@@ -64,7 +64,7 @@ Serializar `modelo_fraude_opt.pkl` y `scaler_fraude.pkl` con `joblib` es fundame
 
 1. Clonar el repositorio y entrar a la carpeta del proyecto:
    ```bash
-   git clone [https://github.com/IanabnersSMRH/Exercicio_Practico_1.git](https://github.com/IanabnersSMRH/Exercicio_Practico_1.git)
+   git clone https://github.com/IanabnersSMRH/Exercicio_Practico_1.git
    cd Exercicio_Practico_1
    ```
 

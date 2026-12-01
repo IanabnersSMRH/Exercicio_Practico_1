@@ -1,10 +1,8 @@
 # Detección de Fraude con Random Forest y AWS (EC2 + S3)
 
-Práctica de Machine Learning ejecutada en una instancia Ubuntu de **AWS EC2** para simular transacciones bancarias (90% normales y 10% fraudes), aplicar escalado `StandardScaler`, optimizar un `RandomForestClassifier` mediante validación cruzada de 5 pliegues (`GridSearchCV` con métrica `roc_auc`), evaluar el modelo y serializar el modelo y el escalador (`.pkl`) para subirlos a **Amazon S3**.
-
----
-
 ## Descripción del proyecto
+
+Práctica de Machine Learning ejecutada en una instancia Ubuntu de **AWS EC2** para simular transacciones bancarias (90% normales y 10% fraudes), aplicar escalado `StandardScaler`, optimizar un `RandomForestClassifier` mediante validación cruzada de 5 pliegues (`GridSearchCV` con métrica `roc_auc`), evaluar el modelo y serializar el modelo y el escalador (`.pkl`) para subirlos a **Amazon S3**.
 
 Este repositorio contiene la implementación de un pipeline de clasificación para la detección de transacciones fraudulentas desarrollado y ejecutado en un entorno virtual de Python sobre **Ubuntu en AWS EC2**.
 

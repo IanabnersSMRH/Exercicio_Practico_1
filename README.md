@@ -11,7 +11,7 @@ El flujo abarca:
 * Estandarización de variables con `StandardScaler` ajustado en entrenamiento para evitar fuga de datos
 * Optimización automática de hiperparámetros (`n_estimators`, `max_depth`, `criterion`) con `RandomForestClassifier(class_weight='balanced')` usando 5-Fold Cross Validation y `roc_auc`
 * Evaluación final con matriz de confusión, reporte de clasificación y ROC-AUC score
-* Serialización con `joblib` de `modelo_fraude_opt.pkl` y `scaler_fraude.pkl`, y carga de ambos artefactos hacia un bucket de **Amazon S3** mediante `boto3
+* Serialización con `joblib` de `modelo_fraude_opt.pkl` y `scaler_fraude.pkl`, y carga de ambos artefactos hacia un bucket de **Amazon S3** mediante boto3
 
 ### Estructura del repositorio
 
